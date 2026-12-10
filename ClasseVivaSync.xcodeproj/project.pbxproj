@@ -1,0 +1,484 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0CD7AEDEC1341133FF69060A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F6CD2194C2DF922639E009D /* SettingsView.swift */; };
+		6F6DDCA6AC63D1AFC372D022 /* HomeworkListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22A18B76345E3FD6DE210127 /* HomeworkListView.swift */; };
+		724052B77168B9127E0AD417 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5BBC20D43985A5D9F3C4B52 /* ContentView.swift */; };
+		7D5CE58A0156E4DCE86B045D /* ClasseVivaAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = F45584758A0E93F1F02742B7 /* ClasseVivaAPI.swift */; };
+		7DFF2620ABF55C818483BB45 /* EventKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CB27C25AE4C0D5A1533D209 /* EventKitService.swift */; };
+		7F541BB7BBCE1C0E2C548264 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8B40A3F1CAC9ADB66B78DD5C /* Assets.xcassets */; };
+		A52B923C0E1CEA2958584F5F /* SyncStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C21949ABDBC7780D06ABDFB1 /* SyncStore.swift */; };
+		AED96F905B8F8DDBCB85A4D3 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E89A36154F30B94AD9CF62 /* KeychainService.swift */; };
+		B66102E045FA76252E89A551 /* SyncManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC44F529F55D587C283BC4ED /* SyncManager.swift */; };
+		CAD2B5236276C9A071094355 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B9904C5CB2AA10CC340CF30 /* LoginView.swift */; };
+		CC2CB8534E1F5D4CF9C11284 /* ClasseVivaSyncTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E9480F993E84A19BEF1EB72 /* ClasseVivaSyncTests.swift */; };
+		CF681BC59BC750DBED65B962 /* ClasseVivaSyncApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9E6963F374608C7A32A8E9A /* ClasseVivaSyncApp.swift */; };
+		DA8E1D5C7B7947D9624CCA27 /* ClasseVivaModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E718BC9AEE1C82704AD3A06 /* ClasseVivaModels.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2B87342CE9F8B277886DF624 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CCD1BDFE40AA20836710EC01;
+			remoteInfo = ClasseVivaSync;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0F6CD2194C2DF922639E009D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		22A18B76345E3FD6DE210127 /* HomeworkListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeworkListView.swift; sourceTree = "<group>"; };
+		2E718BC9AEE1C82704AD3A06 /* ClasseVivaModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClasseVivaModels.swift; sourceTree = "<group>"; };
+		3B9904C5CB2AA10CC340CF30 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		5718BA8B2965F0F686C8E55B /* ClasseVivaSync.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClasseVivaSync.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6CB27C25AE4C0D5A1533D209 /* EventKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventKitService.swift; sourceTree = "<group>"; };
+		6E9480F993E84A19BEF1EB72 /* ClasseVivaSyncTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClasseVivaSyncTests.swift; sourceTree = "<group>"; };
+		7BFED03D1DF6454A6409F07E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		87D1F151250A9FF7B6372D46 /* ClasseVivaSyncTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ClasseVivaSyncTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B40A3F1CAC9ADB66B78DD5C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C21949ABDBC7780D06ABDFB1 /* SyncStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncStore.swift; sourceTree = "<group>"; };
+		CC44F529F55D587C283BC4ED /* SyncManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncManager.swift; sourceTree = "<group>"; };
+		D2E89A36154F30B94AD9CF62 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		D5BBC20D43985A5D9F3C4B52 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F45584758A0E93F1F02742B7 /* ClasseVivaAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClasseVivaAPI.swift; sourceTree = "<group>"; };
+		F9E6963F374608C7A32A8E9A /* ClasseVivaSyncApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClasseVivaSyncApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		205F2BC6E24D7D856CEED464 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B66922237CFD5E3198F3275A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		021F2B7F3E0C61452C987484 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5718BA8B2965F0F686C8E55B /* ClasseVivaSync.app */,
+				87D1F151250A9FF7B6372D46 /* ClasseVivaSyncTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		12E9DF2F0820E9F612A165AB /* ClasseVivaSyncTests */ = {
+			isa = PBXGroup;
+			children = (
+				6E9480F993E84A19BEF1EB72 /* ClasseVivaSyncTests.swift */,
+			);
+			path = ClasseVivaSyncTests;
+			sourceTree = "<group>";
+		};
+		1DF401F405384E02A0BF02D3 /* ClasseVivaSync */ = {
+			isa = PBXGroup;
+			children = (
+				F9E6963F374608C7A32A8E9A /* ClasseVivaSyncApp.swift */,
+				9911C8090D10EFAB1ED672C2 /* Models */,
+				D072337BD2CD1B18DAEC184E /* Services */,
+				38DC3EC5BB18656AEB7EC09F /* Views */,
+				8B40A3F1CAC9ADB66B78DD5C /* Assets.xcassets */,
+				7BFED03D1DF6454A6409F07E /* Info.plist */,
+			);
+			path = ClasseVivaSync;
+			sourceTree = "<group>";
+		};
+		38DC3EC5BB18656AEB7EC09F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3B9904C5CB2AA10CC340CF30 /* LoginView.swift */,
+				22A18B76345E3FD6DE210127 /* HomeworkListView.swift */,
+				0F6CD2194C2DF922639E009D /* SettingsView.swift */,
+				D5BBC20D43985A5D9F3C4B52 /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		6CFC827E67DCAE34C72B9CED = {
+			isa = PBXGroup;
+			children = (
+				1DF401F405384E02A0BF02D3 /* ClasseVivaSync */,
+				12E9DF2F0820E9F612A165AB /* ClasseVivaSyncTests */,
+				021F2B7F3E0C61452C987484 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9911C8090D10EFAB1ED672C2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2E718BC9AEE1C82704AD3A06 /* ClasseVivaModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D072337BD2CD1B18DAEC184E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D2E89A36154F30B94AD9CF62 /* KeychainService.swift */,
+				F45584758A0E93F1F02742B7 /* ClasseVivaAPI.swift */,
+				6CB27C25AE4C0D5A1533D209 /* EventKitService.swift */,
+				C21949ABDBC7780D06ABDFB1 /* SyncStore.swift */,
+				CC44F529F55D587C283BC4ED /* SyncManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		261EC7E8302EBAF96062E8C8 /* ClasseVivaSyncTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B64A9011D3A1996DD533CD6 /* Build configuration list for PBXNativeTarget "ClasseVivaSyncTests" */;
+			buildPhases = (
+				475130CC3A4BA67C6683AB73 /* Sources */,
+				B66922237CFD5E3198F3275A /* Frameworks */,
+				4DC6CBAFD235D30EF87970F9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				75DDA2DC43726DE6A2C3DB95 /* PBXTargetDependency */,
+			);
+			name = ClasseVivaSyncTests;
+			productName = ClasseVivaSyncTests;
+			productReference = 87D1F151250A9FF7B6372D46 /* ClasseVivaSyncTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CCD1BDFE40AA20836710EC01 /* ClasseVivaSync */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2835358D79238265300CDAC /* Build configuration list for PBXNativeTarget "ClasseVivaSync" */;
+			buildPhases = (
+				DBF6CD71B0C4EC30100789D3 /* Sources */,
+				205F2BC6E24D7D856CEED464 /* Frameworks */,
+				05E689F15507506FE0040640 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClasseVivaSync;
+			productName = ClasseVivaSync;
+			productReference = 5718BA8B2965F0F686C8E55B /* ClasseVivaSync.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					261EC7E8302EBAF96062E8C8 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = CCD1BDFE40AA20836710EC01;
+					};
+					CCD1BDFE40AA20836710EC01 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 45DEA8368E74E8D36B2EC1B0 /* Build configuration list for PBXProject "ClasseVivaSync" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = it;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				it,
+			);
+			mainGroup = 6CFC827E67DCAE34C72B9CED;
+			productRefGroup = 021F2B7F3E0C61452C987484 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CCD1BDFE40AA20836710EC01 /* ClasseVivaSync */,
+				261EC7E8302EBAF96062E8C8 /* ClasseVivaSyncTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		05E689F15507506FE0040640 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7F541BB7BBCE1C0E2C548264 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC6CBAFD235D30EF87970F9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		475130CC3A4BA67C6683AB73 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC2CB8534E1F5D4CF9C11284 /* ClasseVivaSyncTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DBF6CD71B0C4EC30100789D3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF681BC59BC750DBED65B962 /* ClasseVivaSyncApp.swift in Sources */,
+				DA8E1D5C7B7947D9624CCA27 /* ClasseVivaModels.swift in Sources */,
+				AED96F905B8F8DDBCB85A4D3 /* KeychainService.swift in Sources */,
+				7D5CE58A0156E4DCE86B045D /* ClasseVivaAPI.swift in Sources */,
+				7DFF2620ABF55C818483BB45 /* EventKitService.swift in Sources */,
+				A52B923C0E1CEA2958584F5F /* SyncStore.swift in Sources */,
+				B66102E045FA76252E89A551 /* SyncManager.swift in Sources */,
+				CAD2B5236276C9A071094355 /* LoginView.swift in Sources */,
+				6F6DDCA6AC63D1AFC372D022 /* HomeworkListView.swift in Sources */,
+				0CD7AEDEC1341133FF69060A /* SettingsView.swift in Sources */,
+				724052B77168B9127E0AD417 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		75DDA2DC43726DE6A2C3DB95 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CCD1BDFE40AA20836710EC01 /* ClasseVivaSync */;
+			targetProxy = 2B87342CE9F8B277886DF624 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0F8B4C7FB77C768D3A78A504 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PQZMM5Y48W;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ClasseVivaSync/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jurygrigoletto.classevivasync;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1DAA2CFFBF6E2812445B9A1F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PQZMM5Y48W;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jurygrigoletto.classevivasync.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ClasseVivaSync.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ClasseVivaSync";
+			};
+			name = Debug;
+		};
+		30C48ACA9D3ED5BF1ECACF5C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PQZMM5Y48W;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jurygrigoletto.classevivasync.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ClasseVivaSync.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ClasseVivaSync";
+			};
+			name = Release;
+		};
+		5E8ACABCCBE1DB5D311988C9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9303EFBCAFCD82C17933C9EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PQZMM5Y48W;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ClasseVivaSync/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jurygrigoletto.classevivasync;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F84FD35CA8548076F2B51EDF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3B64A9011D3A1996DD533CD6 /* Build configuration list for PBXNativeTarget "ClasseVivaSyncTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DAA2CFFBF6E2812445B9A1F /* Debug */,
+				30C48ACA9D3ED5BF1ECACF5C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		45DEA8368E74E8D36B2EC1B0 /* Build configuration list for PBXProject "ClasseVivaSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E8ACABCCBE1DB5D311988C9 /* Debug */,
+				F84FD35CA8548076F2B51EDF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2835358D79238265300CDAC /* Build configuration list for PBXNativeTarget "ClasseVivaSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9303EFBCAFCD82C17933C9EB /* Debug */,
+				0F8B4C7FB77C768D3A78A504 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}
